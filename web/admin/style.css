@@ -1,0 +1,382 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf6ff;
+    color: #35536b;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #b6e0fa, #82c5ed);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    box-shadow: 0 4px 15px #7bbce544;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+.admin-link {
+    display: inline-block;
+    margin-top: 18px;
+    background: white;
+    color: #438fbe;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.admin-link:hover {
+    background: #eaf6ff;
+    transform: translateY(-2px);
+}
+
+/* MAIN */
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+.products,
+.cart {
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px #7bbce533;
+    width: 360px;
+    border: 2px solid #d5edfc;
+}
+
+h2 {
+    color: #65addb;
+    margin-bottom: 20px;
+}
+
+.product {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 5px;
+    border-bottom: 1px solid #e0f0fa;
+}
+
+.product span {
+    font-size: 14px;
+}
+
+.product small {
+    display: block;
+    color: #86b8d5;
+    margin-top: 5px;
+}
+
+/* BUTTONS */
+
+button {
+    background: #a7d8f5;
+    color: #315a78;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 11px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #75bee9;
+    transform: scale(1.03);
+}
+
+button:disabled {
+    background: #dceaf2;
+    color: #8499a8;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.checkout {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    background: #78c1ed;
+    color: white;
+}
+
+/* CART */
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 5px;
+    border-bottom: 1px solid #e0f0fa;
+}
+
+#total {
+    margin: 25px 0;
+    color: #438fbe;
+    font-size: 21px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #c8e8fa;
+    text-align: center;
+    padding: 22px;
+    color: #4b83a6;
+    margin-top: 30px;
+}
+
+/* ADMIN PANEL */
+
+.admin-container {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.admin-title {
+    color: #438fbe;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* STATISTICS */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #7bbce522;
+    border: 2px solid #d5edfc;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+}
+
+.stat-card h3 {
+    color: #70b5df;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.stat-card p {
+    font-size: 27px;
+    font-weight: bold;
+    color: #438fbe;
+}
+
+/* ADMIN SECTIONS */
+
+.admin-section {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px #7bbce522;
+    border: 2px solid #d5edfc;
+    overflow-x: auto;
+}
+
+.admin-section h2 {
+    margin-bottom: 22px;
+}
+
+/* PRODUCT FORM */
+
+.admin-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+}
+
+.admin-form input,
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #d5edfc;
+    border-radius: 11px;
+    outline: none;
+    font-size: 15px;
+    background: #f8fcff;
+    color: #35536b;
+}
+
+.admin-form input:focus,
+.login-box input:focus {
+    border-color: #74c0fc;
+    background: white;
+}
+
+/* TABLE */
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #e0f0fa;
+    text-align: left;
+}
+
+.admin-table th {
+    color: #438fbe;
+    background: #eaf6ff;
+}
+
+.admin-table tr:hover {
+    background: #f5fbff;
+}
+
+/* EDIT AND DELETE */
+
+.edit-btn {
+    background: #74c0fc;
+    color: white;
+    margin: 3px;
+}
+
+.delete-btn {
+    background: #ff9aab;
+    color: white;
+    margin: 3px;
+}
+
+.delete-btn:hover {
+    background: #f47e94;
+}
+
+/* ORDERS */
+
+.order-card {
+    background: #f0f9ff;
+    border: 1px solid #d5edfc;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 15px;
+}
+
+.order-card h3 {
+    color: #438fbe;
+    margin-bottom: 10px;
+}
+
+.order-card p {
+    margin: 8px 0;
+}
+
+.order-card ul {
+    padding-left: 22px;
+    margin-top: 10px;
+}
+
+.order-card li {
+    padding: 5px;
+}
+
+/* LOGIN */
+
+.login-box {
+    max-width: 400px;
+    margin: 70px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 8px 25px #7bbce533;
+    border: 2px solid #d5edfc;
+}
+
+.login-box h2 {
+    margin-bottom: 15px;
+}
+
+.login-box p {
+    color: #75a9c9;
+}
+
+.login-box input {
+    margin: 20px 0;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 14px;
+    background: #74c0fc;
+    color: white;
+    font-size: 16px;
+}
+
+#loginMessage {
+    color: #e57386;
+    margin-top: 15px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .admin-container {
+        padding: 12px;
+    }
+
+    .admin-table th,
+    .admin-table td {
+        padding: 9px;
+        font-size: 13px;
+    }
+
+    .login-box {
+        margin: 35px 15px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    main {
+        padding: 20px 12px;
+    }
+
+    .products,
+    .cart {
+        width: 100%;
+    }
+}
